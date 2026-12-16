@@ -1,4 +1,4 @@
-DRIVERS := rclick_ensure
+DRIVERS := rclick_ensure exec_audit
 
 .PHONY: all clean $(DRIVERS)
 
